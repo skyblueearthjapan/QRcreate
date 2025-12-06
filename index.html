@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QRコード名刺カード生成</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+    <div class="container screen-only">
+        <header>
+            <h1>🎴 QRコード名刺カード生成</h1>
+            <p>名刺カードの情報を入力して、A4用紙に8枚印刷できます</p>
+        </header>
+
+        <div class="form-section">
+            <div id="cardsInputArea"></div>
+            <div class="button-group">
+                <button id="addCardBtn" class="btn btn-primary">➕ カードを追加</button>
+                <button id="generateBtn" class="btn btn-success">✨ プレビュー生成</button>
+                <button id="printBtn" class="btn btn-secondary">🖨️ 印刷</button>
+            </div>
+        </div>
+
+        <div class="preview-info">
+            <p>💡 A4用紙に8枚（2列×4行）のカードが印刷されます</p>
+        </div>
+    </div>
+
+    <div id="previewArea" class="preview-area"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

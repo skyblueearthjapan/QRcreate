@@ -1,0 +1,311 @@
+/* ===== 基本スタイル ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #667eea;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+/* ===== フォームスタイル ===== */
+.form-section {
+    margin-bottom: 30px;
+}
+
+.card-input {
+    background: #f8f9fa;
+    border: 2px solid #e9ecef;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.card-input-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.card-input-title {
+    font-weight: bold;
+    color: #667eea;
+    font-size: 1.1rem;
+}
+
+.remove-card-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: background 0.3s;
+}
+
+.remove-card-btn:hover {
+    background: #c82333;
+}
+
+.input-group {
+    margin-bottom: 12px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #495057;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+.input-group textarea {
+    resize: vertical;
+    min-height: 60px;
+}
+
+/* ===== ボタンスタイル ===== */
+.button-group {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.btn-primary {
+    background: #667eea;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #5568d3;
+}
+
+.btn-success {
+    background: #28a745;
+    color: white;
+}
+
+.btn-success:hover {
+    background: #218838;
+}
+
+.btn-secondary {
+    background: #6c757d;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: #5a6268;
+}
+
+/* ===== プレビュー情報 ===== */
+.preview-info {
+    text-align: center;
+    padding: 15px;
+    background: #e7f3ff;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.preview-info p {
+    color: #0056b3;
+    font-weight: 500;
+}
+
+/* ===== 画面表示時のみ ===== */
+.screen-only {
+    display: block;
+}
+
+/* ===== プレビューエリア ===== */
+.preview-area {
+    margin-top: 40px;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+}
+
+/* ===== 名刺カードスタイル ===== */
+.business-card {
+    width: 91mm;
+    height: 55mm;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 8mm;
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    position: relative;
+    overflow: hidden;
+    margin: 5mm;
+    page-break-inside: avoid;
+}
+
+.business-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+}
+
+.card-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-right: 8mm;
+}
+
+.card-title {
+    font-size: 18pt;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 4mm;
+    line-height: 1.2;
+}
+
+.card-subtitle {
+    font-size: 10pt;
+    color: #667eea;
+    margin-bottom: 3mm;
+    font-weight: 500;
+}
+
+.card-description {
+    font-size: 8pt;
+    color: #666;
+    line-height: 1.5;
+    white-space: pre-line;
+}
+
+.card-right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qr-code-container {
+    background: white;
+    padding: 3mm;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== 印刷スタイル ===== */
+@media print {
+    @page {
+        size: A4;
+        margin: 10mm;
+    }
+
+    body {
+        background: white;
+        padding: 0;
+        margin: 0;
+    }
+
+    .screen-only {
+        display: none !important;
+    }
+
+    .preview-area {
+        margin: 0;
+        padding: 0;
+        background: white;
+        display: grid;
+        grid-template-columns: repeat(2, 91mm);
+        grid-template-rows: repeat(4, 55mm);
+        gap: 5mm;
+        justify-content: center;
+        align-content: start;
+        width: 210mm;
+        height: 297mm;
+    }
+
+    .business-card {
+        margin: 0;
+        box-shadow: none;
+        border: 1px solid #ccc;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+}
+
+/* ===== 画面プレビュー時のグリッドレイアウト ===== */
+@media screen {
+    .preview-area {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(91mm, 1fr));
+        gap: 10mm;
+        max-width: 210mm;
+        margin: 30px auto;
+    }
+}
